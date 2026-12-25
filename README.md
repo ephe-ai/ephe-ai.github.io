@@ -1,7 +1,7 @@
 # ephe-ai.github.io
 
-Ephe AI bağlantı sayfası: https://ephe-ai.github.io
+Ephe'nin sayfası: https://ephe-ai.github.io
 
-Düz HTML, CSS ve biraz JavaScript. Derleme adımı yok, bağlantılar `index.html` içinde.
+Düz HTML, CSS ve JavaScript, derleme adımı yok. Müzik `ephe.mp3`, ışığın izlediği eğriler `isik.js` içinde.
 
-YouTube bölümündeki son video kanaldan kendiliğinden gelir.
+Tasarım, banner ve müzik izinsiz kullanılamaz.

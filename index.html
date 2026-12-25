@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="tr">
+<!-- © Ephe. Tasarım, banner ve müzik izinsiz kullanılamaz. -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ephe AI</title>
-  <meta name="description" content="Bir şeyler icat ediyorum. YouTube, Instagram, X ve GitHub hesaplarım burada.">
+  <title>Ephe</title>
+  <meta name="description" content="Bir şeyler icat ediyorum. YouTube, GitHub, Instagram ve X hesaplarım burada.">
   <meta name="theme-color" content="#000000">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ephe AI">
+  <meta property="og:title" content="Ephe">
   <meta property="og:description" content="Bir şeyler icat ediyorum">
   <meta property="og:url" content="https://ephe-ai.github.io/">
   <meta property="og:image" content="https://ephe-ai.github.io/img/kart.jpg">
@@ -18,53 +19,26 @@
   <link rel="apple-touch-icon" href="img/ikon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
-  <script src="son-video.js" defer></script>
+  <script src="isik.js" defer></script>
+  <script src="muzik.js" defer></script>
 </head>
 <body>
   <header>
-    <img src="img/ephe.jpg" width="900" height="900" alt="Ephe kedisine sarılıyor">
-    <div>
-      <h1>ephe</h1>
-      <p>bir şeyler icat ediyorum</p>
-    </div>
+    <h1 role="img" aria-label="Ephe"></h1>
+    <canvas aria-hidden="true"></canvas>
   </header>
 
-  <main>
-    <section class="youtube">
-      <a class="link" href="https://www.youtube.com/@epheai?sub_confirmation=1">
-        <span>youtube <small>@epheai</small></span>
-        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M37.6 27.1s-.3 2.4-1.4 3.5c-1.4 1.4-2.9 1.4-3.6 1.5-5 .4-12.4.4-12.4.4s-9.2-.1-12.1-.4c-.8-.1-2.6-.1-3.9-1.5-1.1-1.1-1.4-3.5-1.4-3.5s-.4-2.9-.4-5.7v-2.7c0-2.9.4-5.7.4-5.7s.3-2.4 1.4-3.5C5.5 8 7 8 7.7 7.9c5-.4 12.4-.4 12.4-.4s7.5 0 12.4.4c.8.1 2.3.1 3.7 1.5 1.1 1.1 1.4 3.5 1.4 3.5s.4 2.9.4 5.7v2.7c-.1 2.9-.4 5.8-.4 5.8zM16.5 14.6v9.9l9.6-5-9.6-4.9z"/></svg>
-      </a>
-      <a class="video" href="https://youtu.be/Koj-s2DaWf4">
-        <img src="https://i.ytimg.com/vi/Koj-s2DaWf4/hq720.jpg" width="1280" height="720" alt="">
-        <span>
-          <small>son video</small>
-          <b>Bu Videoyu Tamamen Opus&nbsp;5.6 Yaptı, Ben Karışmadım</b>
-        </span>
-      </a>
-    </section>
+  <nav aria-label="Bağlantılar">
+    <a href="https://www.youtube.com/@epheai?sub_confirmation=1">YouTube</a>
+    <a href="https://github.com/ephe-ai">GitHub</a>
+    <a href="https://www.instagram.com/ephe.ai">Instagram</a>
+    <a href="https://x.com/ephe_ai">X</a>
+    <a href="mailto:ephebusiness@gmail.com">E-posta</a>
+  </nav>
 
-    <a class="link instagram" href="https://www.instagram.com/ephe.ai">
-      <span>instagram <small>@ephe.ai</small></span>
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 7c4.2 0 4.7 0 6.3.1 1.5.1 2.3.3 3 .5.7.4 1.2.7 1.8 1.3.5.5.9 1.1 1.2 1.8.2.5.5 1.4.5 3 .2 1.6.2 2.1.2 6.3s0 4.7-.1 6.3c-.1 1.5-.3 2.3-.5 3-.3.7-.6 1.2-1.2 1.8-.5.5-1.1.9-1.8 1.2-.5.2-1.4.5-3 .5-1.7.2-2.2.2-6.4.2s-4.7 0-6.3-.1c-1.5-.1-2.3-.3-3-.5-.7-.4-1.2-.7-1.8-1.3-.5-.5-.9-1.1-1.2-1.8-.2-.5-.5-1.4-.5-3C7 24.7 7 24.2 7 20s0-4.7.1-6.3c.1-1.5.3-2.3.5-3 .4-.7.7-1.2 1.3-1.8.5-.5 1.1-.9 1.8-1.2.5-.2 1.4-.5 3-.5C15.3 7.1 15.8 7 20 7zm0-2.7c-4.3 0-4.8 0-6.5.1-1.6 0-2.8.3-3.8.7-1 .4-1.9.9-2.8 1.8-.9.9-1.4 1.8-1.8 2.8-.4 1-.6 2.1-.7 3.8-.1 1.7-.1 2.2-.1 6.5s0 4.8.1 6.5c0 1.6.3 2.8.7 3.8.4 1 .9 1.9 1.8 2.8.9.9 1.7 1.4 2.8 1.8 1 .4 2.1.6 3.8.7 1.6.1 2.2.1 6.5.1s4.8 0 6.5-.1c1.6-.1 2.9-.3 3.8-.7 1-.4 1.9-.9 2.8-1.8.9-.9 1.4-1.7 1.8-2.8.4-1 .6-2.1.7-3.8.1-1.6.1-2.2.1-6.5s0-4.8-.1-6.5c-.1-1.6-.3-2.9-.7-3.8-.4-1-.9-1.9-1.8-2.8-.9-.9-1.7-1.4-2.8-1.8-1-.4-2.1-.6-3.8-.7-1.7-.1-2.2-.1-6.5-.1zM20 11.9c-4.5 0-8.1 3.7-8.1 8.1s3.7 8.1 8.1 8.1 8.1-3.7 8.1-8.1-3.6-8.1-8.1-8.1zm0 13.3c-2.9 0-5.2-2.3-5.2-5.2s2.3-5.2 5.2-5.2 5.2 2.3 5.2 5.2-2.3 5.2-5.2 5.2zM30.6 11.6a1.9 1.9 0 1 1-3.8 0 1.9 1.9 0 0 1 3.8 0z"/></svg>
-    </a>
-
-    <a class="link x" href="https://x.com/ephe_ai">
-      <span>x <small>@ephe_ai</small></span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-    </a>
-
-    <a class="link github" href="https://github.com/ephe-ai">
-      <span>github <small>ephe-ai</small></span>
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M36 20.3c0 3.5-1 6.6-3.1 9.4-2 2.8-4.7 4.7-7.9 5.8-.4.1-.6 0-.8-.1-.2-.2-.3-.4-.3-.6v-4.4c0-1.3-.4-2.3-1.1-3 .8-.1 1.5-.2 2.1-.4.6-.2 1.3-.4 2-.8.7-.4 1.2-.8 1.7-1.4.5-.5.8-1.3 1.1-2.2s.4-2 .4-3.1c0-1.7-.5-3.1-1.6-4.3.5-1.3.5-2.7-.2-4.2-.4-.1-1 0-1.7.2-.7.3-1.4.6-1.9.9l-.7.4c-1.3-.4-2.6-.5-4-.5s-2.7.2-4 .5c-.2-.2-.5-.3-.9-.6-.4-.2-.9-.5-1.7-.8-.8-.3-1.4-.4-1.8-.3-.6 1.6-.7 3-.1 4.2-1.1 1.2-1.6 2.6-1.6 4.3 0 1.2.1 2.2.4 3.1s.6 1.6 1.1 2.2 1 1 1.7 1.4c.7.4 1.3.6 2 .8.6.2 1.3.3 2.1.4-.6.5-.9 1.2-1 2.1-.3.1-.6.2-.9.3-.3.1-.7.1-1.2.1s-.9-.1-1.4-.4c-.5-.3-.8-.7-1.2-1.3-.3-.4-.6-.8-1-1.1-.4-.3-.8-.4-1-.5L9 26.5c-.3 0-.5 0-.6.1-.1.1-.1.1-.1.2s.1.2.2.3c.1.1.2.2.3.2l.1.1c.3.1.6.4.9.8s.5.7.7 1.1l.2.5c.2.5.5 1 .9 1.3.4.3.9.5 1.4.6.5.1 1 .1 1.4.1.5 0 .9 0 1.2-.1l.5-.1v3c0 .2-.1.5-.3.6-.2.2-.5.2-.8.1-3.2-1.1-5.8-3-7.9-5.8S4 23.8 4 20.3c0-2.9.7-5.6 2.1-8S9.5 7.8 12 6.4s5.1-2.1 8-2.1 5.6.7 8 2.1 4.4 3.4 5.8 5.8 2.2 5.2 2.2 8.1z"/></svg>
-    </a>
-
-    <a class="link eposta" href="mailto:ephebusiness@gmail.com">
-      <span>e-posta <small>ephebusiness@gmail.com</small></span>
-      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M38 13.8v16.8c0 1.4-1.1 2.5-2.5 2.5h-31C3.1 33.1 2 32 2 30.6V10.4C2 9 3.1 7.9 4.5 7.9h31c1.4 0 2.5 1.1 2.5 2.5v3.4zM4.5 30.8h31c.1 0 .2 0 .2-.2V16l-15 10.2c-.2.1-.4.2-.7.2s-.5 0-.7-.2L4.4 16v14.6c0 .1 0 .2.1.2zm31-20.6h-31c-.1 0-.2 0-.2.2v2.7l15.6 10.6 15.7-10.6v-2.7c0-.1 0-.2-.1-.2z"/></svg>
-    </a>
-  </main>
+  <audio src="ephe.mp3" preload="auto"></audio>
+  <button id="muzik" type="button" aria-pressed="false">Müziği çal</button>
 </body>
 </html>
